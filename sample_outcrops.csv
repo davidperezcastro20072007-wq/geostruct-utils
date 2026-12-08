@@ -1,0 +1,5 @@
+id,lon,lat,lithology,dip_direction,dip
+ST-01,-3.5986,37.1773,Limestone,135,32
+ST-02,-3.6012,37.1790,Sandstone,142,28
+ST-03,-3.5950,37.1755,Marl,310,45
+ST-04,-3.5921,37.1810,Dolomite,128,19
